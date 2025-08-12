@@ -44,6 +44,7 @@ import "./RegistroUsuario.css";
 import { useState } from "react";
 import RegistroUsuario from "./RegistroUsuario";
 import ListaUsuarios from "./ListaUsuarios";
+import Temporizador from "./Temporizador";
 
 function App() {
   const [usuarios, setUsuarios] = useState([]);
@@ -56,6 +57,7 @@ function App() {
     <div className="App">
       <RegistroUsuario onAgregar={agregarUsuario} />
       <ListaUsuarios usuarios={usuarios} />
+      <Temporizador />
     </div>
   );
 }

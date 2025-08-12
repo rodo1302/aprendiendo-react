@@ -117,3 +117,33 @@ body {
   border-radius: 5px;
   margin-bottom: 8px;
 }
+
+.temporizador {
+  text-align: center;
+  margin-top: 20px;
+  background: rgba(0, 0, 0, 0.5);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.6);
+  border-radius: 10px;
+  color: #fff;
+  width: 300px;
+}
+
+.temporizador h2 {
+  margin-right: 35px;
+}
+
+.temporizador button {
+  background: transparent;
+  border: 1px solid #03e9f4;
+  color: #03e9f4;
+  padding: 10px 20px;
+  font-size: 16px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.temporizador button:hover {
+  background: #03e9f4;
+  color: #141414;
+}
