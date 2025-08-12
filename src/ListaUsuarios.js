@@ -2,20 +2,18 @@ import React from "react";
 
 function ListaUsuarios({ usuarios }) {
   return (
-    <div>
-      <h2>Usuarios Registrados</h2>
-      {usuarios.length === 0 ? (
-        <p>No hay usuarios registrados aún.</p>
-      ) : (
+    <div className="contenedor">
+      <div className="lista-usuarios">
+        <h2>Lista de Usuarios</h2>
         <ul>
           {usuarios.map((usuario, index) => (
             <li key={index}>
-              <strong>{usuario.nombre}</strong> - {usuario.email} (
-              {usuario.edad})
+              <strong>{usuario.nombre}</strong> - {usuario.email} -{" "}
+              {usuario.edad} años
             </li>
           ))}
         </ul>
-      )}
+      </div>
     </div>
   );
 }

@@ -40,7 +40,7 @@ import "./App.css";
 //     </div>
 //   );
 // }
-
+import "./RegistroUsuario.css";
 import { useState } from "react";
 import RegistroUsuario from "./RegistroUsuario";
 import ListaUsuarios from "./ListaUsuarios";
@@ -54,7 +54,6 @@ function App() {
 
   return (
     <div className="App">
-      <h1>Registro de Usuarios</h1>
       <RegistroUsuario onAgregar={agregarUsuario} />
       <ListaUsuarios usuarios={usuarios} />
     </div>

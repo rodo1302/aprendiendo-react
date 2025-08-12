@@ -24,30 +24,44 @@ function RegistroUsuario({ onAgregar }) {
   }
 
   return (
-    <form onSubmit={manejarEnvio}>
-      <input
-        type="text"
-        name="nombre"
-        placeholder="Nombre"
-        value={form.nombre}
-        onChange={manejarCambio}
-      ></input>
-      <input
-        type="email"
-        name="email"
-        placeholder="Email"
-        value={form.email}
-        onChange={manejarCambio}
-      ></input>
-      <input
-        type="number"
-        name="edad"
-        placeholder="Edad"
-        value={form.edad}
-        onChange={manejarCambio}
-      ></input>
-      <button type="submit">Registrar</button>
-    </form>
+    <div className="registro-box">
+      <h2>Registro de Usuario</h2>
+      <form onSubmit={manejarEnvio}>
+        <div className="user-box">
+          <input
+            type="text"
+            name="nombre"
+            value={form.nombre}
+            onChange={manejarCambio}
+          />
+          <label>Nombre</label>
+        </div>
+
+        <div className="user-box">
+          <input
+            type="email"
+            name="email"
+            value={form.email}
+            onChange={manejarCambio}
+          />
+          <label>Email</label>
+        </div>
+
+        <div className="user-box">
+          <input
+            type="number"
+            name="edad"
+            value={form.edad}
+            onChange={manejarCambio}
+          />
+          <label>Edad</label>
+        </div>
+
+        <button type="submit" className="registro-button">
+          Registrar
+        </button>
+      </form>
+    </div>
   );
 }
 
