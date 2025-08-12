@@ -39,6 +39,7 @@ body {
   border-bottom: 1px solid #fff;
   outline: none;
   background: transparent;
+  -moz-appearance: textfield;
 }
 
 .user-box label {
@@ -91,10 +92,12 @@ body {
 .lista-usuarios {
   margin-top: 20px;
   padding: 20px;
-  background-color: #f8f9fa;
+  background: rgba(0, 0, 0, 0.5);
+  box-sizing: border-box;
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.6);
   border-radius: 10px;
-  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
   width: 300px;
+  color: #fff;
 }
 
 .lista-usuarios h2 {
@@ -109,7 +112,7 @@ body {
 
 .lista-usuarios li {
   padding: 8px;
-  background-color: #ffffff;
+  background: rgba(0, 0, 0, 0.5);
   border: 1px solid #ddd;
   border-radius: 5px;
   margin-bottom: 8px;

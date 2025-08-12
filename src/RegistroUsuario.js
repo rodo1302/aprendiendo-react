@@ -31,6 +31,7 @@ function RegistroUsuario({ onAgregar }) {
           <input
             type="text"
             name="nombre"
+            required
             value={form.nombre}
             onChange={manejarCambio}
           />
@@ -41,6 +42,7 @@ function RegistroUsuario({ onAgregar }) {
           <input
             type="email"
             name="email"
+            required
             value={form.email}
             onChange={manejarCambio}
           />
@@ -51,6 +53,7 @@ function RegistroUsuario({ onAgregar }) {
           <input
             type="number"
             name="edad"
+            required
             value={form.edad}
             onChange={manejarCambio}
           />
